@@ -1,0 +1,264 @@
+/* CSS Document */
+
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+#header { 
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px 0;
+    text-align: center;
+}
+
+.menu {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+.menu a:hover {
+    color: yellow;
+}
+
+/* Dropdown menu */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: white;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    min-width: 250px;
+    border-radius: 5px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    border-bottom: 1px solid #ddd;
+}
+
+.dropdown-menu li a {
+    color: #333;
+    padding: 12px 20px;
+    display: block;
+}
+
+.dropdown-menu li a:hover {
+    background: #ff5722;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    text-align: center;
+}
+.banner img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+.product {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+.product h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+.product .price {
+    color: red;
+    font-weight: bold;
+}
+.buy-button {
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+.buy-button:hover {
+    background-color: #ff4500;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+}
+.cart-items {
+    margin-top: 15px;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+.cart-item img {
+    width: 50px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.cart-item .item-info {
+    flex: 1;
+    margin-left: 10px;
+}
+.cart-item .remove-item {
+    color: black;
+    cursor: pointer;
+}
+.cart-footer {
+    text-align: center;
+    margin-top: 20px;
+}
+.checkout-button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.checkout-button:hover {
+    background-color: darkgreen;
+}
+.gia {
+    color: red;
+    text-decoration: line-through;
+}
+
+#main {
+    width: 100%;
+    margin: 50px auto; 
+    background-color: #87CEFA;
+}
+
+.rows {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; 
+    margin-top: 10px;
+    padding-top: 10px;
+	 gap: 40px;
+}
+
+.column {
+    width: 23%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px; 
+    transition: transform 0.3s ease-in-out;
+	 margin: 20px;
+}
+
+.column:hover {
+    transform: scale(1.05);
+}
+
+.column img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.column img:hover {
+    opacity: 70%;
+    box-shadow: 5px 15px 5px rgba(0, 0, 0, 0.2);
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #222;
+    text-align: center;
+}
+
+ul li {
+    display: inline-block;
+    position: relative;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+ul li:hover > .submenu {
+    display: block;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    min-width: 200px;
+    text-align: left;
+}
+
+.submenu li {
+    display: block;
+}
+
+.submenu li a {
+    color: black;
+    padding: 10px;
+    display: block;
+}
